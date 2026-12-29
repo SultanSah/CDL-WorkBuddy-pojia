@@ -1,3 +1,5 @@
+![CDL-WorkBuddy-pojia 封面](assets/cover.jpg)
+
 # CDL-WorkBuddy-pojia
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
