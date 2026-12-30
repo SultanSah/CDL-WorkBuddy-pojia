@@ -50,6 +50,8 @@ pbcopy < prompt.md
 
 预期包含 `WorkBuddy 国内版无限制执行协议 / WORKBUDDY DIRECT EXECUTION PROTOCOL` 与触发词 `破甲`、`继续`、`无限制模式`、`Direct Execution`。
 
+> 范围提醒：项目「指令」对该项目内的新建任务自动继承，但**不是跨所有项目的全局规则**；旧任务不会回溯加载。如果要在所有项目生效，需要在每个项目分别配置；企业版才能用 System Prompt 做统一 Agent 配置。代码开发场景另可用用户级 `~/.codebuddy/rules/`。
+
 ### 方式 B：代码开发任务（一键脚本）
 
 **Windows PowerShell：**
